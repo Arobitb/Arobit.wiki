@@ -1,4 +1,5 @@
 ![erp software ](https://s3.amazonaws.com/8silo.penzu.com/photos/15671799/huge/erp%20software%20development%20company.jpg)
+
 Working in a much denser environment, management tools have never been so needed for businesses to run the world. The global market for ERP is expected to reach $183 billion in 2024, where 1.4 million companies are set to invest in the solutions offered by [ERP software](https://www.arobit.com/erp-development). This brings massive change in how resources are managed, more operations streamlined, and productivity maximized.
 
 ## What is ERP software?
